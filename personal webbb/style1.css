@@ -1,0 +1,49 @@
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Card diperbesar */
+.card {
+  width: 220px; 
+                    height: 220px; 
+                    object-fit: cover; 
+                    border-radius: 20px;
+                    border: 2px solid rgba(255,255,255,0.5);
+                    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+                    margin-bottom: 25px;
+                    backdrop-filter: blur(5px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Gambar ikut membesar dengan proporsi yang bagus */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Hover tetap smooth */
+.card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+.project {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

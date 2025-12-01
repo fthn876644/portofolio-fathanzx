@@ -1,0 +1,208 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9; /* Warna latar belakang kontras */
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px; /* Ukuran sedikit lebih besar */
+    height: 100vh;
+    background: #2c3e50; /* Warna biru tua profesional */
+    color: white;
+    padding: 20px 0; /* Padding vertikal saja */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Pastikan sidebar di atas konten */
+    box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+    display: flex; /* Menggunakan Flexbox untuk menata elemen dalam sidebar */
+    flex-direction: column;
+}
+
+/* ANIMASI MASUK (Slide In) */
+.sidebar {
+    transform: translateX(-100%); /* Awal tersembunyi */
+    animation: slideIn 0.8s ease-out forwards; /* Animasi lebih smooth */
+}
+
+@keyframes slideIn {
+    to { 
+        transform: translateX(0); 
+    }
+}
+
+.sidebar .logo {
+    text-align: center;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    font-size: 1.6em;
+    font-weight: 600;
+    color: #ecf0f1; /* Warna cerah untuk logo */
+    padding: 0 20px;
+}
+
+/* LINK NAVIGASI */
+.nav-links {
+    flex-grow: 1; /* Biarkan link mengambil ruang tersisa */
+    padding: 0 20px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 12px 15px;
+    margin: 8px 0;
+    font-size: 1.1em;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #3498db; /* Warna biru cerah saat hover */
+    color: #fff;
+    transform: translateX(5px);
+    box-shadow: 0 0 5px rgba(0, 179, 255, 0.5);
+}
+
+/* PEMUTAR MUSIK */
+.music-player {
+    padding: 20px;
+    border-top: 1px solid #34495e; /* Garis pemisah */
+    text-align: center;
+    color: #3498db;
+}
+
+.music-player audio {
+    width: 100%;
+    /* Mengubah warna kontrol audio agar terlihat di latar belakang gelap (tergantung browser) */
+    filter: invert(0.9) hue-rotate(180deg);
+}
+
+.song-info {
+    font-size: 0.8em;
+    color: #bdc3c7;
+    margin-top: 5px;
+}
+
+/* IFRAME - KONTEN UTAMA */
+.content-frame {
+    margin-left: 250px; /* Sesuaikan dengan lebar sidebar 250px */
+    width: calc(100% - 250px);
+    height: 100vh;
+    border: none;
+    padding: 30px;
+    /* Tambahkan animasi masuk untuk konten utama (misalnya fade in) */
+    opacity: 0;
+    animation: fadeIn 1.2s ease-out 0.8s forwards; /* Tunda setelah sidebar muncul */
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* FORM */
+.contact-form {
+    max-width: 500px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: none;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #4a4aee;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #3737d6;
+}
+.contact {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.about {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+.project {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.card1 {
+    width: 120px;
+}
+.Home {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
